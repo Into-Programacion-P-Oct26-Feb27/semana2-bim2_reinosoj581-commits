@@ -40,7 +40,7 @@ public class Ejemplo042 {
         System.out.printf("%s\n",
                 acumulador);
 /*
-          /*  El doublenos ayuda para cambiar el tipo de la variable, segun lo 
+          /*  El double nos ayuda para cambiar el tipo de la variable, segun lo 
         que se necesita para presentar*/
 
         

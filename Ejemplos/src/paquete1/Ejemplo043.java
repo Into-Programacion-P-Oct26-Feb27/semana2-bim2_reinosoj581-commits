@@ -5,6 +5,9 @@
  */
 package paquete1;
 
+import java.util.Locale;
+import java.util.Scanner;
+
 /**
  *
  * @author reroes
@@ -17,14 +20,23 @@ public class Ejemplo043 {
     public static void main(String[] args) {
         // Declarar y generar arreglos en Java
 
+        Scanner entrada = new Scanner(System.in);
+        entrada.useLocale(Locale.US);
+
         // arreglo de tipo entero
-        // int[] arreglo1 = new int[5];
+        int[] arreglo1 = new int[5];
         int suma = 0;
         double promedio;
-        int[] arreglo1 = {1000, 1, 2, 2000, 300};
         String acumulador = "";
         // System.out.println(arreglo1.length);
         // arreglo1[2] = 1000;
+        int valor;
+          for (int i = 0; i < arreglo1.length; i++) {
+              System.out.println("Ingrese un valor porfavor:");
+              valor = entrada.nextInt();
+              arreglo1[i] = valor;
+          }
+        
         for (int i = 0; i < arreglo1.length; i++) {
             suma = suma + arreglo1[i];
             acumulador = String.format("%sSubíndice o Índice %d, "
