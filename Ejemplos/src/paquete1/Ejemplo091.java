@@ -22,7 +22,7 @@ public class Ejemplo091 {
         // Se declara un arreglo de tipo double, llamado promedios
         double[] promedios = {8.1, 9, 9.5, 10, 9.9};
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
-        String[] carrera = {"Computacion", "Electronica", "Economia", "Derecho", "Medicina"};
+        String[] carrera = {"Computacion", "Electronica", "Economia", "Derecho", "Nutricion"};
         String[] ciclo = {"Ciclo 1", "Ciclo 4", "Ciclo 2", "Ciclo 9", "Ciclo 3"};
 
         String mensajeFinal = ""; // variable que acumula un reporte final
